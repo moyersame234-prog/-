@@ -538,7 +538,7 @@
 			
 			for prop, value in next, options do
 				if prop == "TextSize" then
-			       value = 8	
+			       value = 11	
 				end 
 				ins[prop] = value
 			end
