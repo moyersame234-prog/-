@@ -536,7 +536,10 @@
 		function library:create(instance, options)
 			local ins = Instance.new(instance) 
 			
-			for prop, value in next, options do 
+			for prop, value in next, options do
+				if prop == "TextSize" then
+			       value = 8	
+				end 
 				ins[prop] = value
 			end
 			
